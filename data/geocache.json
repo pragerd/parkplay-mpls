@@ -515,5 +515,12 @@
     "source": "nominatim",
     "query": "North Commons Recreation center, Minneapolis, MN",
     "display": "North Commons Recreation Center, 1801, James Avenue North, Harrison, Near North, Minneapolis, Hennepin County, Minnesota, 55411, United States"
+  },
+  "Bethune Park, Mary McCleod": {
+    "lat": 44.9868152,
+    "lng": -93.2961548,
+    "source": "nominatim",
+    "query": "Bethune Park, Minneapolis, MN",
+    "display": "Bethune Park, 1304, Near North, Minneapolis, Hennepin County, Minnesota, 55411, United States"
   }
 }
